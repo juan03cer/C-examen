@@ -1,0 +1,14 @@
+/Users/juancer/Documents/C#/MiApp/bin/Debug/net9.0/MiApp
+/Users/juancer/Documents/C#/MiApp/bin/Debug/net9.0/MiApp.deps.json
+/Users/juancer/Documents/C#/MiApp/bin/Debug/net9.0/MiApp.runtimeconfig.json
+/Users/juancer/Documents/C#/MiApp/bin/Debug/net9.0/MiApp.dll
+/Users/juancer/Documents/C#/MiApp/bin/Debug/net9.0/MiApp.pdb
+/Users/juancer/Documents/C#/MiApp/obj/Debug/net9.0/MiApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/juancer/Documents/C#/MiApp/obj/Debug/net9.0/MiApp.AssemblyInfoInputs.cache
+/Users/juancer/Documents/C#/MiApp/obj/Debug/net9.0/MiApp.AssemblyInfo.cs
+/Users/juancer/Documents/C#/MiApp/obj/Debug/net9.0/MiApp.csproj.CoreCompileInputs.cache
+/Users/juancer/Documents/C#/MiApp/obj/Debug/net9.0/MiApp.dll
+/Users/juancer/Documents/C#/MiApp/obj/Debug/net9.0/refint/MiApp.dll
+/Users/juancer/Documents/C#/MiApp/obj/Debug/net9.0/MiApp.pdb
+/Users/juancer/Documents/C#/MiApp/obj/Debug/net9.0/MiApp.genruntimeconfig.cache
+/Users/juancer/Documents/C#/MiApp/obj/Debug/net9.0/ref/MiApp.dll
